@@ -1,0 +1,31 @@
+# REST API using Node.js
+
+## Overview
+
+This project demonstrates the development of a RESTful API using Node.js and Express.
+
+## Features
+
+- CRUD Operations
+- JSON Responses
+- Error Handling
+- Route Management
+
+## Technologies
+
+- Node.js
+- Express.js
+- JavaScript
+
+## How to Run
+
+npm install
+
+npm start
+
+## Learning Outcomes
+
+- REST API development
+- Backend architecture
+- HTTP methods
+- API testing with Postman
